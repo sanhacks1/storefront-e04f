@@ -1,0 +1,5 @@
+{
+  "name": "storefront",
+  "version": "1.0.0",
+  "dependencies": {"backoffice": "git+https://github.com/sanhacks1/backoffice.git#main"}
+}
